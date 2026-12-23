@@ -2,68 +2,246 @@
 
 # 👋 Hola, soy Amelia Cristina Herrera Briceño
 
-### Data Analyst · Data Scientist · Database Analyst · Storyteller
+### Data Analyst | Business Intelligence | Business Analytics
 
-📍 Valparaíso, Chile
+**Transforming Data into Business Insights**
+
+📍 Quilpué, Región de Valparaíso, Chile
 
 </div>
 
 ---
 
-## 🧬 Sobre mí
+## 📊 Sobre mí
 
-Soy bióloga apasionada y analista de datos con conocimientos en Python, MongoDB, MySQL y Power BI, con experiencia en biotecnología. Estoy lista para impulsar innovación y descubrimiento en el mundo del Data Science.
+Soy Analista de Datos con orientación a Business Intelligence
+y análisis de negocios.
 
-Actualmente en transición hacia Data Science con proyectos prácticos. Busco oportunidades laborales donde aportar mi experiencia en análisis de datos y machine learning.
+Combino formación científica en Biología con conocimientos
+de Python, SQL, PostgreSQL, Power BI y Excel para transformar
+información compleja en conocimiento útil para la toma de
+decisiones.
+
+He participado en proyectos aplicados de salud digital,
+minería y análisis de información, desarrollando soluciones
+relacionadas con procesamiento de datos, indicadores,
+visualización y modelos predictivos.
+
+Me interesa especialmente aplicar el análisis de datos
+a la optimización de procesos, la gestión empresarial
+y la generación de valor para las organizaciones.
 
 ---
 
 ## 💼 Experiencia Profesional
 
-### Data Analyst – Proyecto AVIA | Fundación Cuidados de Salud (ONG) – Argentina
-**Feb – May 2026**
+### 📈 Data Analyst Freelance | Mine-Cost
+**Proyecto Minero, Perú | May – Sep 2026**
 
-- Contribuí a AVIA, una iniciativa de salud digital que desarrolla modelos predictivos para adultos mayores usando grandes bases de datos longitudinales internacionales (HRS, Gateway to Global Aging).
-- Ejecuté extracción, limpieza y preparación rigurosa de datasets longitudinales complejos, asegurando la variabilidad natural de los datos y el correcto tratamiento de registros faltantes sin distorsión artificial.
-- Diseñé variables clínicas y demográficas para entrenamiento de modelos supervisados, manteniendo integridad estadística estricta y evitando sesgos metodológicos (como la pseudo-replicación).
-- Apoyé la validación interna y externa de algoritmos predictivos, generando reportes analíticos e insights para el equipo científico multidisciplinario.
-- Gestioné pipelines de datos con Docker y Snowstorm (SNOMED CT) para estandarización de terminología médica.
-- Soporte de backend con Django; exploración de datos avanzada y manipulación estadística en Python (pandas, NumPy) usando Visual Studio Code.
+- Implementé funcionalidades para el análisis y gestión
+  de información operativa y financiera en una aplicación minera.
+- Trabajé con bases de datos PostgreSQL y Supabase.
+- Desarrollé consultas SQL para organizar y consolidar información.
+- Implementé KPIs y dashboards relacionados con costos y producción.
+- Incorporé validaciones y controles de calidad de datos.
+- Adapté procesos y cálculos originalmente desarrollados
+  en Excel a una aplicación web con React y Node.js.
+
+**Tecnologías:** Python, SQL, PostgreSQL, Supabase,
+React, Node.js y Excel.
+
+---
+
+### 🧬 Data Analyst | Proyecto AVIA
+**Fundación Cuidados de Salud, Argentina | Feb – May 2026**
+
+- Participé en una iniciativa de salud digital orientada
+  al desarrollo de modelos predictivos de fragilidad
+  en adultos mayores.
+- Procesé datasets longitudinales internacionales
+  (HRS, Gateway to Global Aging).
+- Realicé extracción, limpieza y preparación de datos.
+- Desarrollé variables clínicas y demográficas para
+  modelos supervisados.
+- Apoyé procesos de validación interna y externa
+  de algoritmos predictivos.
+- Generé reportes analíticos para el equipo científico.
+- Trabajé con Docker y Snowstorm (SNOMED CT)
+  para estandarización de terminología médica.
+- Realicé análisis exploratorio con Python,
+  pandas y NumPy.
+
+**Tecnologías:** Python, pandas, NumPy, Docker,
+Snowstorm, Django y SQL.
 
 ---
 
 ## 🚀 Proyectos Destacados
 
-- **Análisis de datos de videojuegos STEAM:** Proyecto completo de Machine Learning, desde procesamiento hasta despliegue en API con Render.
-- **Análisis de accidentes de tránsito en CABA, Argentina:** KPIs y dashboards en Power BI sobre datos 2016–2021.
-- **Transporte eléctrico en Nueva York:** Proyecto grupal de análisis, ML y despliegue en Azure para toma de decisiones en tiempo real.
+### ⛏️ Mine-Cost | Análisis y Gestión Minera
+
+Aplicación orientada a la gestión de información
+operativa y financiera en operaciones mineras.
+
+**Áreas:** Business Intelligence, bases de datos,
+KPIs y visualización de información.
+
+**Tecnologías:** React, Node.js, PostgreSQL,
+Supabase y SQL.
 
 ---
 
-## 🎓 Formación
+### 🏥 Proyecto AVIA | Health Data Analytics
 
-- Diplomado en Data Science y Machine Learning — SoyHenry Bootcamp (800 h, 2024)
-- Diplomado en Data Science — GEM Perú (140 h, 2024)
-- Magíster en Ciencias Biológicas — Universidad de Valparaíso (2013)
-- Licenciatura en Biología — PUCV (2002)
+Análisis de datos clínicos longitudinales
+internacionales para apoyar el desarrollo
+y validación de modelos predictivos.
+
+**Áreas:** Data Analytics, Data Quality,
+Predictive Modeling y Health Data.
+
+**Tecnologías:** Python, pandas, NumPy y Docker.
 
 ---
 
-## 🛠️ Habilidades
+### 🚕 Transporte Eléctrico en Nueva York
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+Proyecto grupal de análisis de datos
+de transporte de pasajeros y movilidad eléctrica.
+
+- Procesamiento y exploración de datos.
+- Aplicación de Machine Learning.
+- Análisis de patrones mediante K-means.
+- Utilización de herramientas en la nube.
+
+**Tecnologías:** Python, Azure, Databricks
+y Apache Spark.
+
+---
+
+### 🚦 Accidentes de Tránsito en CABA
+
+Análisis de accidentes de tránsito ocurridos
+entre 2016 y 2021 en Buenos Aires, Argentina.
+
+- Limpieza y transformación de datos.
+- Análisis exploratorio.
+- Desarrollo de indicadores.
+- Visualización mediante Power BI.
+
+**Tecnologías:** Python, SQL, Power BI y Excel.
+
+---
+
+### 🎮 Análisis de Videojuegos STEAM
+
+Proyecto de Machine Learning que incluye
+procesamiento de datos, entrenamiento de modelos
+y despliegue de una API.
+
+**Tecnologías:** Python, Machine Learning,
+FastAPI y Render.
+
+---
+
+## 🎓 Formación Académica
+
+### Ciencia de Datos
+
+- **Data Science y Machine Learning**
+  SoyHenry Bootcamp | 800 horas | 2024
+
+- **Diplomado en Ciencia de Datos**
+  GEM Perú | 140 horas | 2024
+
+### Ciencias Biológicas
+
+- **Magíster en Ciencias Biológicas**
+  Mención Radicales Libres en Biomedicina
+  Universidad de Valparaíso | 2013
+
+- **Licenciatura en Biología**
+  Pontificia Universidad Católica de Valparaíso | 2002
+
+---
+
+## 🛠️ Habilidades Técnicas
+
+### 📊 Business Intelligence & Analytics
+
+- Power BI
+- Microsoft Excel
+- KPIs y dashboards
+- Data Visualization
+- Exploratory Data Analysis
+- Business Reporting
+
+### 🗄️ Bases de Datos
+
+- SQL
+- PostgreSQL
+- Supabase
+- Modelamiento de datos
+- Consultas y transformación de información
+
+### 🐍 Programación y Ciencia de Datos
+
+- Python
+- pandas
+- NumPy
+- SciPy
+- SymPy
+- Machine Learning
+- Predictive Analytics
+- Data Cleaning
+- Data Quality
+
+### ☁️ Herramientas y Desarrollo
+
+- Git y GitHub
+- Docker
+- Microsoft Azure
+- Databricks
+- Apache Spark
+- React
+- Node.js
+
+---
+
+## 🎯 Intereses Profesionales
+
+- Business Intelligence
+- Business Analytics
+- Data Analytics
+- Financial Analytics
+- Data Quality
+- Business Process Optimization
+- Data-Driven Decision Making
 
 ---
 
 ## 📫 Contacto
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/melinnicri)
+📧 **Email:** melinnicri@gmail.com
+
+💼 **LinkedIn:**
+[Amelia Cristina Herrera Briceño](https://cl.linkedin.com/in/amelia-cristina-herrera-briceno-31b98515)
+
+💻 **GitHub:**
+[github.com/melinnicri](https://github.com/melinnicri)
+
+🌐 **Portafolio:**
+[melinnicri.github.io](https://melinnicri.github.io/)
+
+---
+
+<div align="center">
+
+**Turning Data into Business Value**
+
+© 2026 Amelia Cristina Herrera Briceño
+
+</div>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amelia-cristina-herrera-briceno-31b98515/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:melinnicri@gmail.com)
